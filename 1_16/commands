@@ -1,0 +1,3 @@
+docker build -t ronaldoflores3552/hello-ronaldo .
+docker run -p 5000:5000 ronaldoflores3552/hello-ronaldo
+docker push ronaldoflores3552/hello-ronaldo

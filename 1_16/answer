@@ -1,0 +1,7 @@
+https://hello-ronaldo16-production.up.railway.app/
+
+Deployed my hello-ronaldo Flask app (from exercise 1.15, pushed to Docker Hub
+as ronaldoflores3552/hello-ronaldo) to Railway.app, deploying directly from
+the Docker Hub image. Adjusted the app to read the PORT environment variable
+so Railway could route traffic to the container correctly, then generated a
+public domain pointing to port 5000.
